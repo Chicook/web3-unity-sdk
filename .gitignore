@@ -77,3 +77,5 @@ crashlytics-build.properties
 # Samples symlink to Samples~
 Samples
 Samples.meta
+config.bat
+node_modules
